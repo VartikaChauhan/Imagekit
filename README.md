@@ -2,8 +2,6 @@
 
 This project is a **full-stack web application** built using **Next.js** that integrates **ImageKit** for advanced image handling and **NextAuth** for secure authentication. The goal of this project is to understand how to build scalable, secure, and media-efficient applications using modern full-stack technologies.
 
-> ⚡ This project was built as part of a learning course and has significantly enhanced my understanding of full-stack development, authentication, and media optimization. It has added strong value to my development profile.
-
 ---
 
 ##  Features
@@ -59,7 +57,7 @@ This is a Next.js project bootstrapped with `create-next-app`.
 
 (1) Clone the repository:
 ```bash
-git clone https://github.com/your-username/Imagekit.git
+git clone https://github.com/VartikaChauhan/Imagekit.git
 cd Imagekit
 ```
 (2) Install dependencies:
@@ -86,7 +84,4 @@ pnpm dev
 # or
 bun dev
 ```
-(5) Open your browser at:
-```bash
-http://localhost:3000
-```
+(5) Open your browser at: http://localhost:3000 to access the application locally while the development server is running.
